@@ -1,0 +1,45 @@
+.item{
+    background-color: rgb(245, 196, 245);
+    height: 500px;
+    width: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 0 4px 15px rgba(0, 1, 1, 1);
+    border-radius: 10px;
+    gap: 1rem;
+    border: 2px solid black;
+}
+
+.title{
+    font-size: 1rem;
+    padding: 1rem;
+    color: rgb(0, 0, 0);
+}
+
+.img1 {
+    width: 25%;
+}
+
+.text {
+    font-size: 10px;
+    margin-left: 5px;
+    color: rgb(207, 167, 223);
+}
+
+.verde{
+    background-color: green;
+}
+
+.desc{
+    color: rgb(0, 0, 0);
+    padding: 1rem;
+}
+
+.price{
+    font-size: 1rem;
+    color: rgb(179, 165, 165);
+    font-weight: 600;
+    background-color: bisque;
+}
